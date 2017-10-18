@@ -64,6 +64,11 @@ Utilizzo il comando BOLEAN: seleziono la parte concava, COMPOUND OBJECTS, BOLEAN
 
 ![](https://github.com/IsabellaPossaghi/labmod17_ex1/blob/master/img/tutorial/869736_9.png)
 
+### IL MODELLO VICINO ALLE FOTO DEL RELATIVO OGGETTO
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex1/blob/master/img/tutorial/869736_1.png)
+
+
 
 
 

@@ -62,6 +62,8 @@ Utilizzo il comando BOLEAN: seleziono la parte concava, COMPOUND OBJECTS, BOLEAN
 
 - Unisco la parte appena ottenuta con il resto del manico (in giallo nella foto), sempre utilizzando BOLEAN: seleziono la parte grigia, COMPOUND OBJECTS, BOLEAN, UNION, ADD OPERANDS e seleziono la parte gialla.
 
+![](https://github.com/IsabellaPossaghi/labmod17_ex1/blob/master/img/tutorial/869736_9.png)
+
 
 
 
